@@ -1,0 +1,29 @@
+{
+  "name": "intelligence-loop",
+  "version": "0.1.0",
+  "description": "Make your platform smarter every time it runs. A self-improving intelligence system that accumulates domain knowledge from operations and generates actionable reports.",
+  "author": "Saiko Intelligence",
+  "repository": "https://github.com/saiko-intelligence/intelligence-loop",
+  "license": "MIT",
+  "agents": [
+    ".claude/agents/insight-extractor.md",
+    ".claude/agents/intelligence-reporter.md"
+  ],
+  "commands": [
+    ".claude/commands/intel-init.md",
+    ".claude/commands/intel-extract.md",
+    ".claude/commands/intel-query.md",
+    ".claude/commands/intel-report.md",
+    ".claude/commands/intel-status.md"
+  ],
+  "keywords": [
+    "intelligence",
+    "learning",
+    "insights",
+    "analytics",
+    "domain-knowledge",
+    "self-improving",
+    "feedback-loop",
+    "claude-code"
+  ]
+}

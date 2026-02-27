@@ -1,0 +1,22 @@
+# Intelligence store data (user-specific)
+# Uncomment to keep your intelligence private:
+# intelligence/domains/
+# intelligence/reports/
+# intelligence/relationships.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/

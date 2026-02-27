@@ -1,0 +1,15 @@
+{
+  "intelligence_loop": {
+    "store_path": "intelligence/",
+    "domains": ["auto"],
+    "extraction_model": "sonnet",
+    "report_model": "sonnet",
+    "min_confidence_threshold": 0.6,
+    "max_insights_per_domain": 100,
+    "deprecation_threshold_days": 90,
+    "auto_extract": false,
+    "report_schedule": "weekly",
+    "report_output": "intelligence/reports/",
+    "cross_domain_analysis": true
+  }
+}
